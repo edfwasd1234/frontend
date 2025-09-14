@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MultiNews Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5072016093514698" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand">The Portal</div>
+    <div class="controls">
+      <select id="sourceSelect" class="select">
+        <option value="bbc">BBC</option>
+        <option value="aljazeera">Al Jazeera</option>
+        <option value="nytimes">NYTimes</option>
+      </select>
+      <input id="search" class="input" placeholder="Search news...">
+      <button id="searchBtn" class="btn">Search</button>
+      <div id="google_translate_element"></div>
+      <button id="openAuth" class="btn alt">Sign up / Login</button>
+    </div>
+  </header>
+
+  <!-- Top banner ad -->
+  <div class="ad-container top-banner">
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-5072016093514698"
+         data-ad-slot="3670212611"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <section id="featured" class="featured"></section>
+
+  <main class="grid" id="newsContainer">
+    <!-- articles go here -->
+  </main>
+
+  <!-- Sidebar ad (separate area) -->
+  <div class="ad-container sidebar-ad" id="sidebarAd">
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-5072016093514698"
+         data-ad-slot="8584994928"
+         data-ad-format="auto"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <!-- Auth modal -->
+  <div id="authModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <h2>Sign up / Login</h2>
+      <form id="authForm">
+        <label>Email<input id="email" type="email" required></label>
+        <label>Password<input id="password" type="password" required></label>
+        <div class="row">
+          <button type="submit" class="btn">Sign up</button>
+          <button type="button" id="loginBtn" class="btn alt">Login</button>
+          <button type="button" id="closeAuth" class="btn outline">Cancel</button>
+        </div>
+        <small id="authMsg"></small>
+      </form>
+    </div>
+  </div>
+
+  <footer class="ftr">© <span id="yr"></span> MultiNews Portal</footer>
+
+  <script src="app.js"></script>
+  <script>
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({pageLanguage: 'en', includedLanguages: 'ar,ru,fr,hi,es,zh'}, 'google_translate_element');
+    }
+  </script>
+  <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>
